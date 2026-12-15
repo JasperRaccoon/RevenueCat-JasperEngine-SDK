@@ -1,0 +1,17 @@
+{
+  "android.min_sdk": 24,
+  "android.target_sdk": 36,
+  "android.internet_access": "require",
+  "android.gradle_dependencies": [
+    "com.revenuecat.purchases:purchases-hybrid-common:21.9.1",
+    "com.revenuecat.purchases:purchases-hybrid-common-ui:21.9.1",
+    "androidx.fragment:fragment-ktx:1.8.9"
+  ],
+  "ios.deployment_target": "15.0",
+  "ios.frameworks": ["StoreKit"],
+  "ios.swift_packages": [{
+    "url": "https://github.com/RevenueCat/purchases-hybrid-common.git",
+    "version": "21.9.1",
+    "products": ["PurchasesHybridCommon", "PurchasesHybridCommonUI"]
+  }]
+}

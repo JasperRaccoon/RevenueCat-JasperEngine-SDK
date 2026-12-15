@@ -1,0 +1,7 @@
+{
+  "status": "verified",
+  "reward": {"type": "virtual_currency", "code": "GOLD", "amount": 3},
+  "more_rewards": [
+    {"type": "entitlement", "identifier": "pro", "expires_at": "2099-12-31T23:59:59Z"}
+  ]
+}

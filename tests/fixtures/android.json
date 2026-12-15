@@ -1,0 +1,17 @@
+[
+  ["setDebugEvents", {"enabled":true}, {}],
+  ["setDebugEvents", {"enabled":false}, {}],
+  ["getCachedOfferings", {}, {}, "unsupported"],
+  ["purchaseProduct", {"type":"INAPP","productIdentifier":"gold","signedDiscountHandle":"expired"}, {}, "unsupported"],
+  ["purchaseProduct", {"type":"INAPP","productIdentifier":"gold","quantity":2}, {}, "unsupported"],
+  ["purchaseProduct", {"type":"SUBS","productIdentifier":"pass","seats":3}, {}, "unsupported"],
+  ["purchaseSubscriptionOption", {"productIdentifier":"pass"}, {}, "bad_args"],
+  ["syncAmazonPurchase", {}, {}, "unsupported"],
+  ["getPromotionalOffer", {}, {}, "unsupported"],
+  ["getStorefront", {}, {"countryCode":"US"}],
+  ["getStorefrontLocale", {}, {"@":"und-US"}],
+  ["showInAppMessages", {"types":["BILLING_ISSUES"]}, {}],
+  ["logInWithIdentity", {"identity":{"source":"oidc","token":"offline"}}, {}, "rc_23"],
+  ["getAmazonLWAConsentStatus", {}, {"@":false}],
+  ["purchaseSubscriptionOption", {"productIdentifier":"pass","optionIdentifier":"missing"}, {}, "rc_0"]
+]

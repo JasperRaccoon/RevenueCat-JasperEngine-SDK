@@ -1,0 +1,286 @@
+{
+  "tag": "11.4.0",
+  "Purchases.cs": {
+    "sha256": "99c6b3618884e8d0619c7414e2ff7f4149db9ae25e34f376e536aef6613fa4a0",
+    "declarations": {
+      "AddAttributionData": [
+        469
+      ],
+      "CanMakePayments": [
+        1405,
+        1415
+      ],
+      "CheckTrialOrIntroductoryPriceEligibility": [
+        947
+      ],
+      "CollectDeviceIdentifiers": [
+        1377
+      ],
+      "Configure": [
+        195
+      ],
+      "EnableAdServicesAttributionTokenCollection": [
+        909
+      ],
+      "GenerateRewardVerificationToken": [
+        784
+      ],
+      "GetAdRewards": [
+        720
+      ],
+      "GetAmazonLWAConsentStatus": [
+        1443
+      ],
+      "GetAppUserId": [
+        552
+      ],
+      "GetCachedVirtualCurrencies": [
+        1547
+      ],
+      "GetCurrentOfferingForPlacement": [
+        688
+      ],
+      "GetCustomerInfo": [
+        631
+      ],
+      "GetEligibleWinBackOffersForPackage": [
+        1600
+      ],
+      "GetEligibleWinBackOffersForProduct": [
+        1584
+      ],
+      "GetOfferings": [
+        682
+      ],
+      "GetProducts": [
+        274
+      ],
+      "GetPromotionalOffer": [
+        1467
+      ],
+      "GetStorefront": [
+        235
+      ],
+      "GetVirtualCurrencies": [
+        1533
+      ],
+      "InvalidateCustomerInfoCache": [
+        975
+      ],
+      "InvalidateVirtualCurrenciesCache": [
+        1569
+      ],
+      "IsAnonymous": [
+        561
+      ],
+      "IsConfigured": [
+        570
+      ],
+      "LogIn": [
+        506
+      ],
+      "LogOut": [
+        531
+      ],
+      "OverridePreferredUILocale": [
+        958
+      ],
+      "ParseAsWebPurchaseRedemption": [
+        1510
+      ],
+      "PollRewardVerification": [
+        802
+      ],
+      "PresentCodeRedemptionSheet": [
+        984
+      ],
+      "PurchaseDiscountedPackage": [
+        420
+      ],
+      "PurchaseDiscountedProduct": [
+        355
+      ],
+      "PurchasePackage": [
+        390
+      ],
+      "PurchasePackageWithWinBackOffer": [
+        1626
+      ],
+      "PurchaseProduct": [
+        323
+      ],
+      "PurchaseProductWithWinBackOffer": [
+        1613
+      ],
+      "PurchaseSubscriptionOption": [
+        426
+      ],
+      "RecordPurchase": [
+        1008
+      ],
+      "RedeemWebPurchase": [
+        1520
+      ],
+      "RestorePurchases": [
+        462
+      ],
+      "SetAd": [
+        1286
+      ],
+      "SetAdGroup": [
+        1275
+      ],
+      "SetAdjustID": [
+        1120
+      ],
+      "SetAirshipChannelID": [
+        1206
+      ],
+      "SetAllowSharingStoreAccount": [
+        541
+      ],
+      "SetAppsFlyerConversionData": [
+        1322
+      ],
+      "SetAppsflyerID": [
+        1132
+      ],
+      "SetAttributes": [
+        1038
+      ],
+      "SetCampaign": [
+        1264
+      ],
+      "SetCleverTapID": [
+        1218
+      ],
+      "SetCreative": [
+        1308
+      ],
+      "SetDebugLogsEnabled": [
+        582
+      ],
+      "SetDisplayName": [
+        1094
+      ],
+      "SetEmail": [
+        1066
+      ],
+      "SetFBAnonymousID": [
+        1144
+      ],
+      "SetFirebaseAppInstanceID": [
+        1242
+      ],
+      "SetKeyword": [
+        1297
+      ],
+      "SetLogHandler": [
+        614
+      ],
+      "SetLogLevel": [
+        591
+      ],
+      "SetMediaSource": [
+        1253
+      ],
+      "SetMixpanelDistinctID": [
+        1230
+      ],
+      "SetMparticleID": [
+        1156
+      ],
+      "SetOnesignalID": [
+        1168
+      ],
+      "SetOnesignalUserID": [
+        1180
+      ],
+      "SetPhoneNumber": [
+        1080
+      ],
+      "SetPushToken": [
+        1108
+      ],
+      "SetSimulatesAskToBuyInSandbox": [
+        1021
+      ],
+      "SetSingularDeviceID": [
+        1194
+      ],
+      "Setup": [
+        161
+      ],
+      "ShowInAppMessages": [
+        1478
+      ],
+      "SyncAmazonPurchase": [
+        899
+      ],
+      "SyncAttributesAndOfferingsIfNeeded": [
+        694
+      ],
+      "SyncObserverModeAmazonPurchase": [
+        879
+      ],
+      "SyncPurchases": [
+        831,
+        860
+      ],
+      "TrackCustomPaywallImpression": [
+        1492,
+        1501
+      ]
+    }
+  },
+  "PurchasesConfiguration.cs": {
+    "sha256": "948f15764f148b01838cddcd613580a1737ceea97c6a36538acc6dc8677d6792",
+    "declarations": {
+      "SetAppUserId": [
+        134
+      ],
+      "SetAutomaticDeviceIdentifierCollectionEnabled": [
+        205
+      ],
+      "SetDangerousSettings": [
+        159
+      ],
+      "SetDeviceIdentifierCollectionMode": [
+        216
+      ],
+      "SetDiagnosticsEnabled": [
+        193
+      ],
+      "SetEnableExternalPurchasesInSimulator": [
+        255
+      ],
+      "SetEntitlementVerificationMode": [
+        177
+      ],
+      "SetPendingTransactionsForPrepaidPlansEnabled": [
+        183
+      ],
+      "SetPreferredUILocaleOverride": [
+        226
+      ],
+      "SetPurchasesAreCompletedBy": [
+        140
+      ],
+      "SetShouldShowInAppMessagesAutomatically": [
+        171
+      ],
+      "SetStoreKitVersion": [
+        165
+      ],
+      "SetUseAmazon": [
+        153
+      ],
+      "SetUseExternalPurchaseCustomLinks": [
+        241
+      ],
+      "SetUserDefaultsSuiteName": [
+        147
+      ]
+    }
+  }
+}

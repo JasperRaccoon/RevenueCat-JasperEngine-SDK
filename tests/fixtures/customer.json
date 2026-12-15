@@ -1,0 +1,25 @@
+{
+  "request_date": "2026-01-01T00:00:00Z",
+  "request_date_ms": 1767225600000,
+  "subscriber": {
+    "original_app_user_id": "offline-player",
+    "first_seen": "2025-11-01T00:00:00Z",
+    "subscriptions": {
+      "pass": {
+        "store": "test_store", "is_sandbox": true, "period_type": "normal",
+        "purchase_date": "2025-12-01T00:00:00Z", "expires_date": "2099-12-01T00:00:00Z",
+        "original_purchase_date": "2025-12-01T00:00:00Z", "ownership_type": "PURCHASED"
+      }
+    },
+    "entitlements": {
+      "pro": {
+        "product_identifier": "pass", "purchase_date": "2025-12-01T00:00:00Z",
+        "expires_date": "2099-12-01T00:00:00Z"
+      }
+    },
+    "non_subscriptions": {
+      "gold": [{"id": "history-1", "store_transaction_id": "order-1", "is_sandbox": true,
+        "purchase_date": "2025-12-25T00:00:00Z", "store": "test_store"}]
+    }
+  }
+}

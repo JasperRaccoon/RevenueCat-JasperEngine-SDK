@@ -1,0 +1,39 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:9.4.1' }
+}
+apply plugin: 'com.android.application'
+repositories { google(); mavenCentral() }
+
+def config = new groovy.json.JsonSlurper().parse(file('../../settings.json'))
+def bridge = System.getenv('JASPER_ANDROID_BRIDGE')
+if (!bridge || !file(bridge + '/java').isDirectory()) throw new GradleException('Set JASPER_ANDROID_BRIDGE to engine/platform/android/java-bridge')
+android {
+    compileSdk config['android.target_sdk']
+    namespace = 'dev.jasper.rcsmoke'
+    ndkVersion = "28.2.13676358"
+    // Isolated fixture only. Allows installing a non-debuggable guard test on an AVD.
+    buildTypes {
+        release { signingConfig = signingConfigs.debug }
+    }
+    defaultConfig {
+        minSdkVersion config['android.min_sdk']
+        targetSdkVersion config['android.target_sdk']
+        ndk { abiFilters 'x86_64', 'arm64-v8a' }
+    }
+    sourceSets {
+        main {
+            java.srcDirs += ['../game/transport/android', bridge + '/java', '../../plugins/native/RevenueCat/android']
+            assets.srcDirs += ["../fixtures", "build/offline"]
+            kotlin.srcDirs += ['../../plugins/native/RevenueCat/android']
+        }
+    }
+    externalNativeBuild {
+        cmake { path file('src/main/cpp/CMakeLists.txt') }
+    }
+}
+dependencies {
+    config['android.gradle_dependencies'].each { implementation it }
+    implementation 'androidx.games:games-activity:3.0.5'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

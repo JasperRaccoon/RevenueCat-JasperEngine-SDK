@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "checks": [
+    {"name": "bundle_id", "status": "failed",
+     "details": {"app_bundle_id": "dev.jasper.other", "sdk_bundle_id": "dev.jasper.rcsmoke"}}
+  ]
+}

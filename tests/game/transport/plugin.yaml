@@ -1,0 +1,4 @@
+schemaVersion: 1
+name: RevenueCatFixtures
+version: 1.0.0
+description: Offline transport for the isolated Jasper smoke game only

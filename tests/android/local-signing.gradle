@@ -1,0 +1,12 @@
+// For an exported examples/smoke workspace and a dedicated emulator only.
+// The release variant remains non-debuggable and uses the SDK's local debug key.
+beforeProject { project ->
+    project.pluginManager.withPlugin("com.android.application") {
+        project.androidComponents.finalizeDsl { dsl ->
+            def signing = dsl.signingConfigs.getByName("debug")
+            if (!signing.storeFile.canonicalPath.startsWith(System.getenv("ANDROID_USER_HOME") + File.separator))
+                throw new GradleException("Use only our test signing directory")
+            dsl.buildTypes.getByName("release").signingConfig = signing
+        }
+    }
+}

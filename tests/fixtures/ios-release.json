@@ -1,0 +1,5 @@
+[
+  ["getState", {}, {"healthDiagnostics":"DISABLED"}],
+  ["checkSDKHealth", {}, {}, "unsupported"],
+  ["getSDKHealthReport", {}, {}, "unsupported"]
+]

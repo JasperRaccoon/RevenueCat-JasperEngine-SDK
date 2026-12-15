@@ -1,0 +1,11 @@
+{
+  "product_details": [
+    {"identifier": "gold", "title": "Gold", "description": "Offline gold", "product_type": "consumable",
+     "default_purchase_option_id": "default",
+     "purchase_options": {"default": {"base_price": {"currency": "USD", "amount_micros": 990000}}}},
+    {"identifier": "pass", "title": "Pass", "description": "Offline monthly pass", "product_type": "subscription",
+     "default_purchase_option_id": "default",
+     "purchase_options": {"default": {"base": {"cycle_count": 1, "period_duration": "P1M",
+         "price": {"currency": "USD", "amount_micros": 2990000}}}}}
+  ]
+}

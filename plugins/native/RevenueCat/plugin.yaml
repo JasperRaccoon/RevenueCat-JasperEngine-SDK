@@ -1,0 +1,15 @@
+schemaVersion: 1
+name: RevenueCat
+version: 1.0.0
+description: RevenueCat purchases and native UI for JasperEngine
+android:
+  gradle_dependencies:
+    - "com.revenuecat.purchases:purchases-hybrid-common:21.9.1"
+    - "com.revenuecat.purchases:purchases-hybrid-common-ui:21.9.1"
+    - "androidx.fragment:fragment-ktx:1.8.9"
+ios:
+  frameworks: [StoreKit]
+  swift_packages:
+    - url: https://github.com/RevenueCat/purchases-hybrid-common.git
+      version: "21.9.1"
+      products: [PurchasesHybridCommon, PurchasesHybridCommonUI]

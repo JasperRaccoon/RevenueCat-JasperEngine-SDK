@@ -1,0 +1,33 @@
+formatVersion: 13
+guid: 03f3ce649c7f4502aafd11eb48363209
+id: 17502417
+name: Main
+scene:
+  backgroundColor: [0.07, 0.13, 0.22, 1]
+sceneType: scene_3d
+mainCamera: 1001
+entities:
+  - type: Entity
+    entity: 1001
+    name: Bridge test
+    components:
+      transform:
+        position: [0, 0, 10]
+        rotation: {x: 0, y: 0, z: 0, w: 1}
+        scale: [1, 1, 1]
+        visible: true
+      camera:
+        enabled: true
+        type: camera_perspective
+        target: [0, 0, 0]
+        up: [0, 1, 0]
+        yfov: 1.0472
+        nearClip: 0.3
+        farClip: 200
+        autoResize: true
+      script:
+        scripts:
+          - type: lua
+            path: Smoke.lua
+            className: Smoke
+            enabled: true

@@ -1,0 +1,23 @@
+{
+  "current_offering_id": "main",
+  "targeting": {"revision": 42, "rule_id": "fixture-rule"},
+  "placements": {"fallback_offering_id": "main", "offering_ids_by_placement": {"reward-shop": "store", "hidden": null}},
+  "offerings": [
+    {"identifier": "main", "description": "Subscriptions", "metadata": {"source": "fixture"},
+     "packages": [{"identifier": "$rc_monthly", "platform_product_identifier": "pass"}]},
+    {"identifier": "store", "description": "Coins", "metadata": {"tokens": 99},
+     "packages": [{"identifier": "coins", "platform_product_identifier": "gold"}]},
+    {"identifier": "approval", "description": "Configured UI", "metadata": {},
+     "packages": [{"identifier": "$rc_monthly", "platform_product_identifier": "pass"}],
+     "paywall": {
+       "id": "offline-template", "template_name": "1", "revision": 1,
+       "asset_base_url": "https://offline.invalid/", "default_locale": "en_US",
+       "localized_strings": {"en_US": {"title": "Offline pass", "call_to_action": "Review purchase",
+         "offer_details": "{{ price }} per month"}},
+       "config": {"packages": ["$rc_monthly"], "default_package": "$rc_monthly",
+         "display_restore_purchases": true,
+         "colors": {"light": {"background": "#FFFFFF", "text_1": "#212835", "text_2": "#384555",
+           "call_to_action_background": "#314DA9", "call_to_action_foreground": "#FFFFFF"}}}
+     }}
+  ]
+}

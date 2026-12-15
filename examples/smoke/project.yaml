@@ -1,0 +1,23 @@
+formatVersion: 2
+name: JasperRevenueCatSmoke
+canvasWidth: 1280
+canvasHeight: 720
+scalingMode: fitwidth
+textureStrategy: none
+assetsDir: assets
+luaDir: scripts
+startSceneId: 17502417
+scenes:
+  - filepath: assets/Main.scene
+    filepathGuid: 03f3ce649c7f4502aafd11eb48363209
+android:
+  packageName: dev.jasper.rcgame
+  minSdk: 24
+  targetSdk: 36
+  architectures:
+    armeabi-v7a: false
+    arm64-v8a: true
+    x86_64: true
+ios:
+  bundleIdentifier: dev.jasper.rcgame
+  deploymentTarget: "15.0"

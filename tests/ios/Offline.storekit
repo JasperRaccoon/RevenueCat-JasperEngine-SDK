@@ -1,0 +1,32 @@
+{
+  "identifier": "C7A4246D-0ABE-4375-A517-71A792517C77",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "0.99", "familyShareable": false, "internalID": "100001",
+      "localizations": [{"description": "Synthetic gold", "displayName": "Offline Gold", "locale": "en_US"}],
+      "productID": "gold", "referenceName": "Gold", "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99", "familyShareable": false, "internalID": "100002",
+      "localizations": [{"description": "Synthetic unlock", "displayName": "Offline Unlock", "locale": "en_US"}],
+      "productID": "unlock", "referenceName": "Unlock", "type": "NonConsumable"
+    }
+  ],
+  "settings": {"_failTransactionsEnabled": false, "_locale": "en_US", "_storefront": "USA", "_storeKitErrors": []},
+  "subscriptionGroups": [
+    {
+      "id": "11001", "localizations": [], "name": "Offline",
+      "subscriptions": [
+        {
+          "adHocOffers": [], "codeOffers": [], "displayPrice": "2.99", "familyShareable": false,
+          "groupNumber": 1, "internalID": "100003", "introductoryOffer": null,
+          "localizations": [{"description": "Synthetic monthly pass", "displayName": "Offline Pass", "locale": "en_US"}],
+          "productID": "pass", "recurringSubscriptionPeriod": "P1M", "referenceName": "Pass",
+          "subscriptionGroupID": "11001", "type": "RecurringSubscription", "winbackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {"major": 4, "minor": 0}
+}

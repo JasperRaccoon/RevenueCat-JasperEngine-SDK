@@ -1,0 +1,5 @@
+{
+  "virtual_currencies": {
+    "GOLD": {"balance": 170, "name": "Gold", "code": "GOLD", "description": "Fixture"}
+  }
+}

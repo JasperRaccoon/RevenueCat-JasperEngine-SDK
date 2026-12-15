@@ -1,0 +1,11 @@
+.DS_Store
+.gradle/
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+__pycache__/
+local.properties
+.swiftpm/
+.cxx/

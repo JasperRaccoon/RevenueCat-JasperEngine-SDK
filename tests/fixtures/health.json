@@ -1,0 +1,22 @@
+{
+  "status": "warning",
+  "project_id": "sample-project",
+  "app_id": "sample-app",
+  "checks": [
+    {"name": "api_key", "status": "passed"},
+    {"name": "products", "status": "warning", "details": {
+      "products": [
+        {"identifier": "pass", "title": "Pass", "status": "ok", "description": "Current"},
+        {"identifier": "gold", "title": "Gold", "status": "needs_action", "description": "Review"}
+      ]
+    }},
+    {"name": "offerings_products", "status": "passed", "details": {
+      "offerings": [
+        {"identifier": "main", "status": "passed", "packages": [
+          {"identifier": "$rc_monthly", "status": "ok", "description": "Monthly",
+           "product_identifier": "pass", "product_title": "Pass"}
+        ]}
+      ]
+    }}
+  ]
+}

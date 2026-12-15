@@ -1,0 +1,4 @@
+[
+  ["configure", {"apiKey":"test_OFFLINE_FIXTURE"}, {}, "test_store_disabled"],
+  ["getState", {}, {"isConfigured":false}]
+]
